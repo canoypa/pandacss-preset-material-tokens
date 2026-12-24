@@ -3,6 +3,7 @@
   "name": "pandacss-preset-material-tokens",
   "description": "Material Design Tokens for Panda CSS.",
   "license": "MIT",
+  "packageManager": "pnpm@11.29.1",
   "keywords": [
     "pandacss",
     "preset",
