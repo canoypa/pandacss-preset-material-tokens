@@ -46,6 +46,21 @@ test("options", (t) => {
   });
 });
 
+// The default variant is covered by "preset output".
+test("variant colors", (t) => {
+  const variants = ["content", "tonal-spot", "vibrant", "expressive", "neutral"];
+  t.assert.snapshot(
+    Object.fromEntries(
+      variants.map((variant) => {
+        const preset = presetMaterialTokens({ sourceColor: 0x8282f4, variant });
+        const { light, dark } = preset.theme.extend.tokens.colors.md;
+        const colors = Object.keys(light).map((name) => [name, `${light[name].value} ${dark[name].value}`]);
+        return [variant, Object.fromEntries(colors)];
+      })
+    )
+  );
+});
+
 test("invalid input", (t) => {
   const make = (options) => () => presetMaterialTokens({ sourceColor: 0x8282f4, ...options });
   const invalid = [
