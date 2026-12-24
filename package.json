@@ -37,7 +37,7 @@
   "devDependencies": {
     "@material/material-color-utilities": "^0.4.0",
     "@pandacss/dev": "^1.12.0",
-    "tsdown": "^0.22.14",
+    "tsdown": "^0.23.0",
     "typescript": "^7.0.2"
   },
   "peerDependencies": {
